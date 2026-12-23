@@ -1,0 +1,16 @@
+{
+  "name": "kala-tailors-site",
+  "version": "3.0.0",
+  "private": true,
+  "description": "KALA TAILORS measurement book with Supabase (Postgres) storage",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --env-file=.env server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.0"
+  }
+}
